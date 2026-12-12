@@ -1,0 +1,17 @@
+{
+    "Best_Model": "Logistic Regression",
+    "Training_Records": 40087,
+    "Testing_Records": 9913,
+    "Accuracy": 0.9709472409966711,
+    "Precision": 0.0,
+    "Recall": 0.0,
+    "F1_Score": 0.0,
+    "ROC_AUC": 0.7390699855699856,
+    "Average_Precision": 0.06154558712635931,
+    "Baseline_Conversion_Rate": 0.029052759003328963,
+    "Top_20_Conversion_Rate": 0.06004036326942482,
+    "Top_20_Lift": 2.0665976426729453,
+    "Top_20_Sales_Capture": 0.4131944444444444,
+    "High_Priority_Threshold": 0.05304321910767957,
+    "Medium_Priority_Threshold": 0.02611076816533184
+}

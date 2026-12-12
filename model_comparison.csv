@@ -1,0 +1,3 @@
+Model,Validation_ROC_AUC,Validation_Average_Precision
+Logistic Regression,0.759510182191641,0.0663999877550877
+Random Forest,0.7555647955347017,0.06417055494934998
